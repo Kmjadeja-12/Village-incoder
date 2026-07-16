@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+process_250.py
+250 villages.csv
